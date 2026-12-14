@@ -63,7 +63,7 @@ Analizar la evolución de las manchas solares entre enero de 2022 y diciembre de
 
 ---
 
-## 👩‍🚀 Integrantes — Grupo 3 (*AstroGirls*)
+## Integrantes — Grupo 3 (*AstroGirls*)
 
 * **Sofía Roca Contreras**
 * **Thiare Negrete Jara**
